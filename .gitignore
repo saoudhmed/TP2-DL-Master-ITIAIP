@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+images.csv
+data_ancien_*/
+tiny-imagenet-200.*
